@@ -3,3 +3,5 @@ site_name: Proyecto Intermodular ASIR
 nav:
   - Inicio: index.md
   - Introducción: 01_introduccion.md
+  - Requisitos: 02_requisitos.md
+  - Matriz: 03_matriz_trazabilidad.md
