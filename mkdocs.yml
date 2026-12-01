@@ -5,3 +5,7 @@ nav:
   - Introducción: 01_introduccion.md
   - Requisitos: 02_requisitos.md
   - Matriz: 03_matriz_trazabilidad.md
+  - Solución ASO: 04_solucion_aso.md
+  - Solución ASGBD: 05_solucion_asgbd.md
+  - Solución IAW: 06_solucion_iaw.md
+  - Solución SRI: 07_solucion_sri.md
