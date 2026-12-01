@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>Solución SRI - Proyecto Intermodular ASIR</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">Proyecto Intermodular ASIR</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Inicio</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../01_introduccion/" class="nav-link">Introducción</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../02_requisitos/" class="nav-link">Requisitos</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../03_matriz_trazabilidad/" class="nav-link">Matriz</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../04_solucion_aso/" class="nav-link">Solución ASO</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../05_solucion_asgbd/" class="nav-link">Solución ASGBD</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../06_solucion_iaw/" class="nav-link">Solución IAW</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">Solución SRI</a>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../06_solucion_iaw/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" class="nav-link disabled">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#solucion-de-servicios-de-red-e-internet-red" class="nav-link">Solución de Servicios de Red e Internet (RED)</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#1-descripcion-de-la-solucion" class="nav-link">1. Descripción de la solución</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#2-topologia-e-inventario-de-red" class="nav-link">2. Topología e inventario de red</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#3-direccionamiento-ip" class="nav-link">3. Direccionamiento IP</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#4-servicios-de-red-dhcp-y-dns" class="nav-link">4. Servicios de red DHCP y DNS</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#5-conexion-a-internet-y-conectividad-entre-dispositivos" class="nav-link">5. Conexión a Internet y conectividad entre dispositivos</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#6-seguridad-de-la-infraestructura-de-red" class="nav-link">6. Seguridad de la infraestructura de red</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#7-pruebas-y-comprobaciones-de-la-infraestructura-de-red" class="nav-link">7. Pruebas y comprobaciones de la infraestructura de red</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="solucion-de-servicios-de-red-e-internet-red">Solución de Servicios de Red e Internet (RED)</h1>
+<h2 id="1-descripcion-de-la-solucion">1. Descripción de la solución</h2>
+<p>La solución propuesta consiste en diseñar una infraestructura de red local para la comunidad de vecinos que permita conectar los equipos informáticos y facilitar la comunicación entre los diferentes dispositivos.</p>
+<p>La red proporcionará conectividad a los ordenadores utilizados por el administrador y el presidente, así como a los dispositivos necesarios para el funcionamiento de los servicios digitales de la comunidad.</p>
+<p>Se establecerá una configuración de red organizada, con direccionamiento IP, acceso a Internet y servicios básicos de red.</p>
+<p>Además, se tendrán en cuenta aspectos relacionados con la seguridad, la disponibilidad y el mantenimiento de la infraestructura.</p>
+<h2 id="2-topologia-e-inventario-de-red">2. Topología e inventario de red</h2>
+<p>La infraestructura de red de la comunidad utilizará una topología en estrella, en la que los diferentes dispositivos estarán conectados a un switch central.</p>
+<p>El router permitirá proporcionar acceso a Internet y gestionar la comunicación entre la red local y el exterior.</p>
+<p>Los dispositivos principales serán:</p>
+<table>
+<thead>
+<tr>
+<th>Dispositivo</th>
+<th>Identificador</th>
+<th>Función</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Router</td>
+<td>R-01</td>
+<td>Proporcionar acceso a Internet y gestionar la red local.</td>
+</tr>
+<tr>
+<td>Switch</td>
+<td>SW-01</td>
+<td>Interconectar los dispositivos de la red.</td>
+</tr>
+<tr>
+<td>Ordenador del administrador</td>
+<td>PC-01</td>
+<td>Acceder a la plataforma web y gestionar la comunidad.</td>
+</tr>
+<tr>
+<td>Ordenador del presidente</td>
+<td>PC-02</td>
+<td>Consultar información y supervisar la comunidad.</td>
+</tr>
+</tbody>
+</table>
+<p>Los dos ordenadores estarán conectados al switch mediante cables Ethernet, mientras que el switch estará conectado al router.</p>
+<p>Esta distribución permitirá centralizar las conexiones y facilitar la administración de la infraestructura de red.</p>
+<h2 id="3-direccionamiento-ip">3. Direccionamiento IP</h2>
+<p>La red local utilizará el rango de direcciones IP <code>192.168.1.0/24</code>, que permitirá identificar y comunicar los diferentes dispositivos conectados.</p>
+<p>La configuración inicial será la siguiente:</p>
+<table>
+<thead>
+<tr>
+<th>Dispositivo</th>
+<th>Dirección IP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Router (R-01)</td>
+<td>192.168.1.1</td>
+</tr>
+<tr>
+<td>Switch (SW-01)</td>
+<td>192.168.1.2</td>
+</tr>
+<tr>
+<td>PC-01 (Administrador)</td>
+<td>192.168.1.10</td>
+</tr>
+<tr>
+<td>PC-02 (Presidente)</td>
+<td>192.168.1.11</td>
+</tr>
+</tbody>
+</table>
+<p>La máscara de subred será <code>255.255.255.0</code> y la puerta de enlace predeterminada será <code>192.168.1.1</code>.</p>
+<p>Se utilizarán direcciones IP estáticas para los dispositivos principales, facilitando su identificación y administración dentro de la red.</p>
+<p>Esta configuración permitirá mantener una estructura organizada y garantizar la comunicación entre los equipos.</p>
+<h2 id="4-servicios-de-red-dhcp-y-dns">4. Servicios de red DHCP y DNS</h2>
+<p>Para facilitar la administración de la red local, se utilizarán los servicios DHCP y DNS.</p>
+<p><strong>Servicio DHCP</strong></p>
+<p>El servicio DHCP permitirá asignar automáticamente direcciones IP a los dispositivos que se conecten a la red.</p>
+<p>Se reservarán las direcciones estáticas de los dispositivos principales y se establecerá un rango DHCP para otros dispositivos, como teléfonos móviles o equipos adicionales.</p>
+<p>El rango inicial de asignación será <code>192.168.1.100</code> a <code>192.168.1.200</code>.</p>
+<p><strong>Servicio DNS</strong></p>
+<p>El servicio DNS permitirá resolver nombres de dominio y facilitar el acceso a los servicios de Internet.</p>
+<p>Se utilizará el servicio DNS del router o los servidores DNS configurados por el proveedor de Internet.</p>
+<p>Estos servicios permitirán simplificar la configuración de los dispositivos y facilitar la comunicación dentro de la infraestructura de red.</p>
+<h2 id="5-conexion-a-internet-y-conectividad-entre-dispositivos">5. Conexión a Internet y conectividad entre dispositivos</h2>
+<p>El router R-01 será el encargado de proporcionar acceso a Internet a los dispositivos conectados a la red local de la comunidad.</p>
+<p>Los equipos PC-01 y PC-02 podrán acceder a Internet para utilizar la plataforma web, consultar documentación y realizar las tareas administrativas correspondientes.</p>
+<p>La comunicación entre los dispositivos se realizará mediante el switch SW-01, que permitirá interconectar los equipos dentro de la misma red local.</p>
+<p>Se realizarán las siguientes comprobaciones:</p>
+<ol>
+<li>Verificar que ambos ordenadores tienen conexión con el router.</li>
+<li>Comprobar la comunicación entre PC-01 y PC-02.</li>
+<li>Verificar que los equipos pueden acceder a Internet.</li>
+<li>Comprobar que la resolución DNS funciona correctamente.</li>
+<li>Verificar que los servicios de red permiten el acceso a la plataforma web.</li>
+</ol>
+<p>Estas comprobaciones permitirán confirmar que la infraestructura de red funciona correctamente y proporciona conectividad a los equipos de la comunidad.</p>
+<h2 id="6-seguridad-de-la-infraestructura-de-red">6. Seguridad de la infraestructura de red</h2>
+<p>Para proteger la infraestructura de red de la comunidad de vecinos, se establecerán diferentes medidas de seguridad destinadas a evitar accesos no autorizados y proteger los dispositivos conectados.</p>
+<p>Las medidas principales serán:</p>
+<ol>
+<li>Configurar una contraseña segura para acceder a la administración del router.</li>
+<li>Utilizar cifrado WPA2 o WPA3 en la red Wi-Fi.</li>
+<li>Mantener actualizado el firmware del router.</li>
+<li>Desactivar los servicios y puertos que no sean necesarios.</li>
+<li>Configurar el firewall del router para controlar las conexiones de red.</li>
+<li>Establecer contraseñas seguras para los dispositivos y servicios de red.</li>
+<li>Limitar el acceso a la red a los dispositivos autorizados.</li>
+</ol>
+<p>Estas medidas permitirán mejorar la protección de la red local y reducir los riesgos relacionados con posibles ataques o accesos no autorizados.</p>
+<h2 id="7-pruebas-y-comprobaciones-de-la-infraestructura-de-red">7. Pruebas y comprobaciones de la infraestructura de red</h2>
+<p>Una vez configurada la infraestructura de red, se realizarán diferentes pruebas para comprobar su correcto funcionamiento.</p>
+<p>Las principales comprobaciones serán:</p>
+<ol>
+<li>Verificar que el router y el switch funcionan correctamente.</li>
+<li>Comprobar que PC-01 y PC-02 tienen las direcciones IP correspondientes.</li>
+<li>Verificar la comunicación entre ambos ordenadores mediante el comando <code>ping</code>.</li>
+<li>Comprobar la comunicación con el router.</li>
+<li>Verificar que los dispositivos pueden acceder a Internet.</li>
+<li>Comprobar que el servicio DHCP asigna correctamente las direcciones IP.</li>
+<li>Verificar que la resolución de nombres DNS funciona correctamente.</li>
+<li>Comprobar que las medidas de seguridad de la red están configuradas adecuadamente.</li>
+</ol>
+<p>Los resultados de estas pruebas se documentarán para confirmar que la infraestructura de red cumple con los requisitos establecidos y permite la comunicación entre los dispositivos de la comunidad.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
